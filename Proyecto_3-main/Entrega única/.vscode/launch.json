@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run VentanaPrincipal",
+            "request": "launch",
+            "mainClass": "interfaz.VentanaPrincipal",
+            "projectName": "Proyecto_3-main"
+        },
+        {
+            "type": "java",
+            "name": "Run ConsolaCliente",
+            "request": "launch",
+            "mainClass": "consola.ConsolaCliente",
+            "projectName": "Proyecto_3-main",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Run ConsolaAdministrador",
+            "request": "launch",
+            "mainClass": "consola.ConsolaAdministrador",
+            "projectName": "Proyecto_3-main",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Run ConsolaPromotor",
+            "request": "launch",
+            "mainClass": "consola.ConsolaPromotor",
+            "projectName": "Proyecto_3-main",
+            "console": "integratedTerminal"
+        }
+    ]
+}
